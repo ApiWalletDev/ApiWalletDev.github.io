@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APIWallet — One API Key and Prepaid Wallet for 14+ Developer APIs</title>
+  <meta name="description" content="APIWallet gives developers and AI agents one API key and prepaid wallet for 14+ developer APIs, plus an MCP gateway for search, SEO, scraping, verification and screenshots.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0b0f14">
+  <link rel="canonical" href="https://apiwalletdev.github.io/">
+  <link rel="icon" type="image/png" href="apiwallet-logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="APIWallet">
+  <meta property="og:title" content="APIWallet — One API Key and Prepaid Wallet for 14+ Developer APIs">
+  <meta property="og:description" content="APIWallet gives developers and AI agents one API key and prepaid wallet for 14+ developer APIs, plus an MCP gateway for search, SEO, scraping, verification and screenshots.">
+  <meta property="og:url" content="https://apiwalletdev.github.io/">
+  <meta property="og:image" content="https://apiwalletdev.github.io/apiwallet-logo.png">
+  <meta property="og:image:alt" content="APIWallet logo">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="APIWallet — One API Key and Prepaid Wallet for 14+ Developer APIs">
+  <meta name="twitter:description" content="APIWallet gives developers and AI agents one API key and prepaid wallet for 14+ developer APIs, plus an MCP gateway for search, SEO, scraping, verification and screenshots.">
+  <meta name="twitter:image" content="https://apiwalletdev.github.io/apiwallet-logo.png">
+  <style>
+    :root{color-scheme:dark;--bg:#0b0f14;--card:#131a22;--line:#27313d;--text:#f3f5f7;--muted:#b2bdc9;--accent:#7ee787}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+    a{color:var(--accent)}
+    .wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+    header{border-bottom:1px solid var(--line)}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 0}
+    .brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:700;font-size:20px}
+    .brand img{width:38px;height:38px;border-radius:8px}
+    .links{display:flex;gap:22px;align-items:center}
+    .links a{color:var(--muted);text-decoration:none}
+    .hero{padding:84px 0 64px;background:radial-gradient(ellipse at top,rgba(126,231,135,.13),transparent 70%);text-align:center}
+    .eyebrow{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:6px 14px;color:var(--accent);font-size:14px}
+    h1{font-size:clamp(38px,7vw,68px);line-height:1.06;letter-spacing:-.035em;margin:22px auto;max-width:850px}
+    h1 span{color:var(--accent)}
+    .lead{max-width:680px;margin:0 auto 32px;color:var(--muted);font-size:20px}
+    .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:650;border:1px solid var(--line)}
+    .primary{background:var(--accent);color:#0b0f14;border-color:var(--accent)}
+    .secondary{color:var(--text)}
+    .btn:hover{filter:brightness(1.15)}
+    main section{padding:48px 0}
+    h2{font-size:32px;line-height:1.2;letter-spacing:-.02em;margin:0 0 12px}
+    p{margin:0 0 20px}
+    .muted{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+    .two{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;min-width:0}
+    h3{font-size:18px;margin:0 0 8px}
+    .card p{font-size:15px;color:var(--muted);margin:0}
+    code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .card code{font-size:16px;color:var(--accent);overflow-wrap:anywhere}
+    .provider{font-size:13px;color:var(--muted);margin-bottom:12px}
+    pre{background:#070a0e;border:1px solid var(--line);border-radius:10px;padding:20px;overflow:auto;font-size:14px;line-height:1.65;margin:16px 0}
+    p code{overflow-wrap:anywhere;font-size:.93em}
+    .closing{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:48px 24px;margin:24px 0 56px}
+    footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
+    footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    footer div{display:flex;gap:18px;flex-wrap:wrap}
+    @media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}.hide{display:none}}
+    @media(max-width:560px){.grid{grid-template-columns:1fr}.hero{padding:56px 0 32px}.links{gap:14px}h2{font-size:27px}main section{padding:32px 0}}
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a class="brand" href="https://apiwallet.dev"><img src="apiwallet-logo.png" alt="" width="38" height="38">APIWallet</a>
+      <div class="links">
+        <a class="hide" href="#tools">Tools</a>
+        <a href="https://apiwallet.dev/docs">Docs</a>
+        <a href="https://github.com/ApiWalletDev/apiwallet-mcp">GitHub</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Unified API and MCP gateway</span>
+      <h1>One API key. One prepaid wallet. <span>14+ developer APIs.</span></h1>
+      <p class="lead">APIWallet gives your apps and AI agents one API key and prepaid wallet for 14+ developer APIs, plus an MCP gateway. Search, scrape, verify and enrich data through REST or MCP.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://apiwallet.dev">Get started with APIWallet</a>
+        <a class="btn secondary" href="https://github.com/ApiWalletDev/apiwallet-mcp">View the MCP server on GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <section aria-labelledby="why">
+      <h2 id="why">Less integration work, simpler billing</h2>
+      <div class="grid">
+        <article class="card"><h3>One prepaid wallet</h3><p>Load a prepaid USD balance and use it across every live provider.</p></article>
+        <article class="card"><h3>Pay per successful call</h3><p>Pay only for successful calls, with no monthly platform subscription.</p></article>
+        <article class="card"><h3>Control over every key</h3><p>Set daily spend limits and restrict which tools each API key can call.</p></article>
+      </div>
+    </section>
+
+    <section id="tools" aria-labelledby="tools-title">
+      <h2 id="tools-title">Live APIWallet tools</h2>
+      <p class="muted">Connect once to use these 14 tools. See the <a href="https://apiwallet.dev/apis">API directory</a> for current rates.</p>
+      <div class="grid">
+        <article class="card"><div class="provider">Brave Search API</div><h3><code>brave_search</code></h3><p>Independent web, news, image, and video search</p></article>
+        <article class="card"><div class="provider">DataForSEO</div><h3><code>dataforseo_serp</code></h3><p>Live Google SERP, Maps, News, keyword volume, Labs, and OnPage</p></article>
+        <article class="card"><div class="provider">Exa AI Search</div><h3><code>exa_search</code></h3><p>Neural search, page contents, find-similar, and cited answers</p></article>
+        <article class="card"><div class="provider">Serper</div><h3><code>serper_google</code></h3><p>Google web, images, news, videos, places, maps, reviews, shopping, scholar, patents, autocomplete, and webpage scrape</p></article>
+        <article class="card"><div class="provider">Tavily</div><h3><code>tavily_search</code></h3><p>AI research search and URL content extraction</p></article>
+        <article class="card"><div class="provider">Firecrawl</div><h3><code>firecrawl_scrape</code></h3><p>URL to markdown/HTML/JSON, site map, search, and crawl</p></article>
+        <article class="card"><div class="provider">ScrapingBee</div><h3><code>scrapingbee_scrape</code></h3><p>Headless Chrome rendering and rotating-proxy scrape</p></article>
+        <article class="card"><div class="provider">Hunter.io</div><h3><code>hunter_email</code></h3><p>Domain search, email finder, and email verifier</p></article>
+        <article class="card"><div class="provider">Prospeo</div><h3><code>prospeo_enrich</code></h3><p>Person/company enrichment and B2B search</p></article>
+        <article class="card"><div class="provider">Reoon</div><h3><code>reoon_verify</code></h3><p>Quick, SMTP power, and bulk email verification</p></article>
+        <article class="card"><div class="provider">Numverify</div><h3><code>numverify_phone</code></h3><p>Phone validation, carrier, and line type</p></article>
+        <article class="card"><div class="provider">IPinfo</div><h3><code>ipinfo_lookup</code></h3><p>IP geolocation, hostname, and ASN</p></article>
+        <article class="card"><div class="provider">ScreenshotOne</div><h3><code>screenshotone_take</code></h3><p>PNG/JPEG/PDF screenshots with a hosted URL</p></article>
+        <article class="card"><div class="provider">Urlbox</div><h3><code>urlbox_render</code></h3><p>PNG/JPEG/WebP/PDF renders with a hosted URL</p></article>
+      </div>
+    </section>
+
+    <section id="developers" aria-labelledby="dev-title">
+      <h2 id="dev-title">Start building in minutes</h2>
+      <p class="muted">Create an account at <a href="https://apiwallet.dev">apiwallet.dev</a> and copy your key from Dashboard → API Keys &amp; MCP. Replace the placeholder with your own key and keep it private.</p>
+      <div class="grid two">
+        <article class="card">
+          <h3>Connect your AI agent with MCP</h3>
+          <p>Remote MCP endpoint: <a href="https://apiwallet.dev/mcp"><code>https://apiwallet.dev/mcp</code></a> (Streamable HTTP). Add this to your Cursor <code>mcp.json</code>:</p>
+<pre><code class="language-json">{
+  &quot;mcpServers&quot;: {
+    &quot;apiwallet&quot;: {
+      &quot;url&quot;: &quot;https://apiwallet.dev/mcp&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer oa_live_...&quot;
+      }
+    }
+  }
+}</code></pre>
+          <p>Setup guides for Claude, Cursor, VS Code, n8n and other clients are in the <a href="https://github.com/ApiWalletDev/apiwallet-mcp">APIWallet MCP repository</a>.</p>
+        </article>
+        <article class="card">
+          <h3>Call the REST API</h3>
+          <p>Use the same API key to make a Google search request from your application:</p>
+<pre><code class="language-bash">curl -X POST https://apiwallet.dev/v1/search/serper \
+  -H &quot;Authorization: Bearer oa_live_...&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -d '{&quot;endpoint&quot;:&quot;search&quot;,&quot;q&quot;:&quot;electric cars uk&quot;,&quot;gl&quot;:&quot;gb&quot;,&quot;num&quot;:10}'</code></pre>
+          <p>Find request parameters and more examples in the <a href="https://apiwallet.dev/docs">REST and MCP documentation</a>.</p>
+        </article>
+      </div>
+    </section>
+
+    <div class="closing">
+      <h2>Build with one wallet for every API</h2>
+      <p class="muted">Create your APIWallet key and connect your first tool today.</p>
+      <a class="btn primary" href="https://apiwallet.dev">Visit APIWallet</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 <a href="https://apiwallet.dev">APIWallet</a></span>
+      <div>
+        <a href="https://apiwallet.dev">Website</a>
+        <a href="https://apiwallet.dev/docs">Documentation</a>
+        <a href="https://github.com/ApiWalletDev/apiwallet-mcp">MCP server</a>
+        <a href="mailto:hello@apiwallet.dev">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
